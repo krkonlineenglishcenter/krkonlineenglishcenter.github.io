@@ -188,7 +188,7 @@ form .button { margin-top: 24px; justify-self: start; }
 .mentor p:last-child { margin-bottom: 0; font-style: italic; }
 
 /* ============ Pied de page ============ */
-footer { background: var(--navy); color: #aeb7e6; text-align: center; padding: 28px 20px; font-size: .88rem; border: none;}
+footer { background: var(--navy); color: #aeb7e6; text-align: center; padding: 28px 20px; font-size: .88rem; border-top: none;}
 footer p { margin: 0 auto; }
 .credits { margin-top: 12px; font-size: .8rem; line-height: 1.6; color: #8b95cc; }
 
