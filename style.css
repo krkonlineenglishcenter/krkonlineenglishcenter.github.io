@@ -184,6 +184,32 @@ form .button { margin-top: 24px; justify-self: start; }
 .notice p { margin: 0; color: var(--muted); }
 .aside-note { margin: 18px 0 0; padding-top: 16px; border-top: 1px solid var(--line); font-size: .9rem; color: var(--muted); }
 
+/* ============ Questions fréquentes ============ */
+.faq details {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  margin-bottom: 8px;
+  max-width: 760px;
+}
+
+.faq summary {
+  cursor: pointer;
+  padding: 16px 20px;
+  font-family: var(--title);
+  font-weight: 700;
+  color: var(--navy);
+}
+
+.faq details[open] summary {
+  border-bottom: 1px solid var(--line);
+}
+
+.faq details p {
+  margin: 0;
+  padding: 14px 20px 18px;
+  color: var(--muted);
+}
+
 /* ============ Mentor et soutien (discret) ============ */
 .mentor { max-width: 760px; border-top: 1px solid var(--line); padding-top: 22px; }
 .mentor h3 { font-size: 1rem; margin-bottom: .3em; }
