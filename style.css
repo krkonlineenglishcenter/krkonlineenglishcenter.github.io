@@ -206,8 +206,12 @@ form .button { margin-top: 24px; justify-self: start; }
 
 .faq details p {
   margin: 0;
-  padding: 14px 20px 18px;
+  padding: 14px 20px 0;
   color: var(--muted);
+}
+
+.faq details p:last-child {
+  padding-bottom: 18px;
 }
 
 /* ============ Mentor et soutien (discret) ============ */
