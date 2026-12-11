@@ -35,7 +35,7 @@
 
         <div>
           <p>Remplissez le formulaire. Nous vous répondons rapidement par email.</p>
-          <p><strong>L'inscription est gratuite.</strong> Votre place est confirmée dès le paiement des frais du mois, à régler à l'avance, au début de chaque mois.</p>
+          <p><strong>L'inscription est gratuite.</strong> Votre place est confirmée dès le paiement des frais du mois, à régler à l'avance, au plus tard le 5 de chaque mois.</p>
 
           <!-- Lien Formspree du centre (ne pas modifier sauf changement de formulaire) -->
           <form id="signup" action="https://formspree.io/f/xkjjylyq" method="POST">
@@ -57,6 +57,10 @@
 
             <label for="goal">Votre objectif en anglais</label>
             <textarea id="goal" name="goal" rows="3" placeholder="Ex. : parler avec des clients, voyager, étudier à l'étranger, trouver un emploi..."></textarea>
+            <label class="consent" for="rules">
+  <input type="checkbox" id="rules" name="rules" value="Oui" required>
+  <span>J'ai lu et j'accepte le <a href="cours.html#reglement" target="_blank" rel="noopener noreferrer">règlement intérieur</a>.</span>
+</label>
 
             <button type="submit" class="button">Envoyer mon inscription</button>
             <p id="form-message" role="status"></p>
@@ -68,7 +72,7 @@
           <ul class="ticks">
             <li>Jeudi de 20h15 à 22h00, samedi de 20h30 à 22h15</li>
             <li>Club de pratique WhatsApp</li>
-            <li>15 000 FCFA par mois, payables au début du mois</li>
+           <li>15 000 FCFA par mois, payables au plus tard le 5 du mois</li>
             <li data-places>10 places disponibles</li>
             <li>Début : jeudi 7 janvier 2027</li>
           </ul>

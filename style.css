@@ -172,6 +172,8 @@ form .button { margin-top: 24px; justify-self: start; }
 #form-message { font-weight: 600; color: var(--navy); min-height: 1.5em; }
 .aside-box { background: var(--white); color: var(--ink); padding: 28px; border: 1px solid var(--line); border-top: 4px solid var(--red); align-self: start; }
 .aside-box h3 { color: var(--navy); }
+.consent { display: flex; align-items: flex-start; gap: 10px; margin-top: 18px; font-weight: 400; }
+.consent input { width: auto; margin-top: 4px; flex: none; }
 
 /* ============ Contact ============ */
 .email-big { font-family: var(--title); font-weight: 700; font-size: clamp(1.2rem, 4.5vw, 1.8rem); margin: 8px 0 20px; word-break: break-all; }
@@ -213,6 +215,15 @@ form .button { margin-top: 24px; justify-self: start; }
 .faq details p:last-child {
   padding-bottom: 18px;
 }
+
+/* ============ Règlement intérieur ============ */
+.reglement { display: grid; gap: 16px; margin-top: 22px; }
+.reglement article { background: var(--white); border: 1px solid var(--line); border-top: 3px solid var(--navy); padding: 20px 22px; }
+.reglement h3 { font-size: 1.05rem; margin: 0 0 10px; color: var(--navy); }
+.reglement ul { margin: 0; padding-left: 20px; }
+.reglement li { margin-bottom: 6px; }
+@media (min-width: 820px) { .reglement { grid-template-columns: 1fr 1fr; } }
+.reglement article:last-child:nth-child(odd) { grid-column: 1 / -1; }
 
 /* ============ Mentor et soutien (discret) ============ */
 .mentor { max-width: 760px; border-top: 1px solid var(--line); padding-top: 22px; }
